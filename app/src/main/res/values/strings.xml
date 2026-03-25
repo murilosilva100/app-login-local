@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">AppTelaLogin</string>
+    <string name="strTitulo">Tela de Login</string>
+    <string name="strSubtitulo">Desenvolvimento Mobile II - Desafio 4</string>
+    <string name="strUsuario">Usuário</string>
+    <string name="strSenha">Senha</string>
+    <string name="strHintUsuario">Digite seu usuário</string>
+    <string name="strHintSenha">Digite sua senha</string>
+    <string name="strTentativas">Tentativas restantes: </string>
+    <string name="btnEntrar">ENTRAR</string>
+    <string name="btnCadastrar">CADASTRAR</string>
+    <string name="btnRecuperarSenha">Esqueceu a senha?</string>
+
+    <string name="strTituloCadastro">Cadastro de Usuário</string>
+    <string name="strNome">Nome</string>
+    <string name="strTelefone">Telefone</string>
+    <string name="strEmail">E-mail</string>
+    <string name="strHintNome">Digite seu nome</string>
+    <string name="strHintTelefone">Digite seu telefone</string>
+    <string name="strHintEmail">Digite seu e-mail</string>
+    <string name="btnFinalizarCadastro">CADASTRAR</string>
+
+    <string name="strTituloRecuperar">Recuperar Senha</string>
+    <string name="strDescricaoRecuperar">Insira seu e-mail para receber as instruções de recuperação.</string>
+    <string name="btnEnviarRecuperacao">ENVIAR E-MAIL</string>
+</resources>
